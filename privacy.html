@@ -111,6 +111,11 @@
             <td>If you subscribe or start the free trial</td>
           </tr>
           <tr>
+            <td>Subscription event history</td>
+            <td>Subscription events reported by RevenueCat (e.g. start, renewal, cancellation, expiry): event type and time, product, period type, store, country code, expiry date, cancellation reason, and the notification itself (with RevenueCat’s subscriber attributes removed).</td>
+            <td>If you subscribe or start the free trial</td>
+          </tr>
+          <tr>
             <td>Operational</td>
             <td>Quota records: virtual try-on (time of each try-on, number of calls used, FASHN job IDs), studio image (time, FASHN job ID, related item) and “Match?” (time of each scan; no photo); daily usage counters (calls per day for AI analysis, clothing image preparation, “Match?” scans, data downloads and product usage records), the total number of studio images you have created over the life of your account, an AI usage record (for each AI call: its purpose, the model used, token counts and outcome; no image, prompt or response content is stored), and your user ID in server logs for debugging; sign-in, sign-out and session refresh events (including IP address). Operations records about service outages contain no user ID. For the account deletion record, see section 9.</td>
             <td>Yes (to prevent abuse)</td>
@@ -124,6 +129,11 @@
             <td>Pre-sign-up counter</td>
             <td>The daily total of steps taken before an account is created (sample screen, sign-up screen, choosing a sign-up method, cancelling, error), by sign-up method and platform (iOS / Android). The counter holds no user, device, session or IP information.</td>
             <td>Not linked to you</td>
+          </tr>
+          <tr>
+            <td>Welcome demo</td>
+            <td>If you try your own clothing item in the welcome demo: the time and stage of the demo, the item’s name and category, FASHN job IDs, the reason for an error, if any; the studio image created and the image of the item on a ready-made mannequin. With your AI permission, your clothing photo is sent to Anthropic and FASHN; the photo you take is not itself stored. Your profile photo and physical details are not used in the demo.</td>
+            <td>Only if you try your own clothing item in the demo</td>
           </tr>
           <tr>
             <td>On your device</td>
@@ -210,6 +220,8 @@
           <tr><td>Keeping consent and permission records; account deletion record</td><td>Consent and permission records; deletion record</td><td>Art. 5/2-ç</td></tr>
           <tr><td>Security, preventing misuse, debugging</td><td>Operational data, server logs, sign-in records (including IP address)</td><td>Art. 5/2-f</td></tr>
           <tr><td>Improving and measuring the product (understanding which steps are used and where problems occur)</td><td>Product usage records</td><td>Art. 5/2-f</td></tr>
+          <tr><td>Running the welcome demo, showing its result and limiting the demo per account</td><td>Welcome demo records and images</td><td>Art. 5/2-c, 5/2-f</td></tr>
+          <tr><td>Tracking subscription status and measuring free trial outcomes</td><td>Subscription event history</td><td>Art. 5/2-c, 5/2-f</td></tr>
           <tr><td>Database backups</td><td>Data in the database (excluding photos)</td><td>Art. 5/2-f</td></tr>
           <tr><td>Responding to support and requests, verifying the applicant’s identity</td><td>Email correspondence</td><td>Art. 5/2-ç, 5/2-c</td></tr>
         </tbody>
@@ -326,6 +338,9 @@
           <tr><td>Product usage records</td><td>13 months; deleted immediately if you delete your account. Database records may remain in backups for up to 30 days.</td></tr>
           <tr><td>Pre-sign-up counter (not linked to you)</td><td>13 months</td></tr>
           <tr><td>Total number of studio images</td><td>For as long as your account exists; deleted immediately if you delete your account</td></tr>
+          <tr><td>Welcome demo record</td><td>13 months; deleted immediately if you delete your account</td></tr>
+          <tr><td>Welcome demo images</td><td>Until you delete your account; if you remove your profile photo or withdraw photo consent, they are deleted at that point</td></tr>
+          <tr><td>Subscription event history</td><td>13 months; deleted immediately if you delete your account</td></tr>
           <tr><td>Operations records (no user ID)</td><td>12 months</td></tr>
           <tr><td>Account deletion record</td><td>Limited to what is needed to show that the deletion took place: the time of deletion, the channel (App, email, under-18 declaration), the types of data deleted, and the outcome of the RevenueCat / Apple steps; and an irreversible digest of the user ID, so that a deleted account can be deleted again if a backup is restored. Kept for at least 3 years, then deleted.</td></tr>
           <tr><td>Server logs</td><td>1 day</td></tr>

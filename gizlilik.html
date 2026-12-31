@@ -111,6 +111,11 @@
             <td>Abone olursan ya da ücretsiz denemeyi başlatırsan</td>
           </tr>
           <tr>
+            <td>Abonelik olay geçmişi</td>
+            <td>RevenueCat’in bildirdiği abonelik olayları (ör. başlangıç, yenileme, iptal, sona erme): olay türü ve zamanı, ürün, dönem türü, mağaza, ülke kodu, bitiş tarihi, iptal nedeni ve bildirimin kendisi (RevenueCat’teki kullanıcı öznitelikleri çıkarılarak).</td>
+            <td>Abone olursan ya da ücretsiz denemeyi başlatırsan</td>
+          </tr>
+          <tr>
             <td>Operasyonel</td>
             <td>Kota kayıtları: sanal deneme (deneme zamanı, kullanılan çağrı sayısı, FASHN işlem kimlikleri), stüdyo görseli (işlem zamanı, FASHN işlem kimliği, ilgili parça) ve “Uyar mı?” (tarama zamanı; fotoğraf yok); günlük kullanım sayaçları (yapay zekâ analizi, kıyafet görseli hazırlama, “Uyar mı?” taraması, veri indirme ve ürün kullanım kayıtları için gün başına çağrı sayısı), hesabın boyunca oluşturduğun toplam stüdyo görseli sayısı, yapay zekâ kullanım kaydı (her yapay zekâ çağrısının amacı, kullanılan model, token sayıları ve sonuç durumu; görsel, istem ya da yanıt içeriği tutulmaz), hata ayıklama için sunucu kayıtlarında kullanıcı kimliğin; giriş, çıkış ve oturum yenileme olayları (IP adresi dahil). Servis kesintilerine ilişkin operasyon kayıtları kullanıcı kimliği içermez. Hesap silme kaydı için bkz. bölüm 9.</td>
             <td>Evet (kötüye kullanımı önlemek için)</td>
@@ -124,6 +129,11 @@
             <td>Kayıt öncesi sayaç</td>
             <td>Hesap açmadan önceki adımların (örnek ekranı, kayıt ekranı, kayıt yönteminin seçimi, vazgeçme, hata) günlük toplam sayısı; kayıt yöntemine ve platforma (iOS / Android) göre. Sayaçta kullanıcı, cihaz, oturum ya da IP bilgisi tutulmaz.</td>
             <td>Kimliksiz</td>
+          </tr>
+          <tr>
+            <td>Karşılama demosu</td>
+            <td>Karşılama demosunda kendi kıyafetini denersen: demonun zamanı ve aşaması, parçanın adı ve kategorisi, FASHN işlem kimlikleri, varsa hata nedeni; oluşturulan stüdyo görseli ve parçanın hazır bir manken üzerindeki görseli. Kıyafet fotoğrafın yapay zekâ izninle Anthropic’e ve FASHN’a gönderilir; çektiğin fotoğrafın kendisi saklanmaz. Demoda profil fotoğrafın ve fiziksel bilgilerin kullanılmaz.</td>
+            <td>Yalnızca demoda kendi kıyafetini denersen</td>
           </tr>
           <tr>
             <td>Cihazda</td>
@@ -210,6 +220,8 @@
           <tr><td>Rıza ve izin kayıtlarının tutulması; hesap silme kaydı</td><td>Rıza ve izin kayıtları; silme kaydı</td><td>m. 5/2-ç</td></tr>
           <tr><td>Güvenlik, kötüye kullanımın önlenmesi, hata ayıklama</td><td>Operasyonel veriler, sunucu kayıtları, giriş kayıtları (IP adresi dahil)</td><td>m. 5/2-f</td></tr>
           <tr><td>Ürünü geliştirme ve ölçüm (hangi adımların kullanıldığını ve nerede sorun yaşandığını anlamak)</td><td>Ürün kullanım kayıtları</td><td>m. 5/2-f</td></tr>
+          <tr><td>Karşılama demosunun yapılması, sonucunun gösterilmesi ve demo hakkının hesap başına sınırlanması</td><td>Karşılama demosu kayıtları ve görselleri</td><td>m. 5/2-c, 5/2-f</td></tr>
+          <tr><td>Abonelik durumunun izlenmesi ve ücretsiz deneme sonuçlarının ölçümü</td><td>Abonelik olay geçmişi</td><td>m. 5/2-c, 5/2-f</td></tr>
           <tr><td>Veritabanı yedekleri</td><td>Veritabanındaki veriler (fotoğraflar hariç)</td><td>m. 5/2-f</td></tr>
           <tr><td>Destek ve başvurulara yanıt, başvuranın kimliğinin doğrulanması</td><td>E-posta yazışmaları</td><td>m. 5/2-ç, 5/2-c</td></tr>
         </tbody>
@@ -326,6 +338,9 @@
           <tr><td>Ürün kullanım kayıtları</td><td>13 ay; hesabını silersen hemen silinir. Veritabanı kayıtları yedeklerde en fazla 30 gün kalabilir.</td></tr>
           <tr><td>Kayıt öncesi sayaç (kimliksiz)</td><td>13 ay</td></tr>
           <tr><td>Toplam stüdyo görseli sayısı</td><td>Hesabın açık olduğu sürece; hesabını silersen hemen silinir</td></tr>
+          <tr><td>Karşılama demosu kaydı</td><td>13 ay; hesabını silersen hemen silinir</td></tr>
+          <tr><td>Karşılama demosu görselleri</td><td>Hesabını silene kadar; profil fotoğrafını kaldırırsan ya da fotoğraf rızasını geri çekersen o anda silinir</td></tr>
+          <tr><td>Abonelik olay geçmişi</td><td>13 ay; hesabını silersen hemen silinir</td></tr>
           <tr><td>Operasyon kayıtları (kullanıcı kimliği içermez)</td><td>12 ay</td></tr>
           <tr><td>Hesap silme kaydı</td><td>Silme işleminin yapıldığını göstermek için gerekli olanla sınırlı bilgi: silme zamanı, silmenin kanalı (Uygulama, e-posta, 18 yaş altı beyanı), silinen veri türleri ve RevenueCat / Apple adımlarının sonucu; ayrıca yedekten geri yükleme hâlinde silinmiş hesabın yeniden silinebilmesi için kullanıcı kimliğinin geri döndürülemeyen bir özeti. En az 3 yıl saklanır, sonra silinir.</td></tr>
           <tr><td>Sunucu kayıtları (log)</td><td>1 gün</td></tr>
